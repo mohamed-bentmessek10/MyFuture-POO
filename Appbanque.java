@@ -7,12 +7,10 @@ public class Appbanque {
 
         Scanner scanner = new Scanner(System.in);
 
-        // ... Variables pour le client ...
         String cin;
         String nom;
         String prenom;
 
-        // ... Variables pour le compte ...
         String numeroCompte;
         double solde;
 
@@ -37,7 +35,6 @@ public class Appbanque {
 
         int choix;
 
-        // Boucle principale
         do {
             System.out.println("\n--- MENU BANKSMART ---");
             System.out.println("1. Consulter le compte");
